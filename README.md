@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Ansa Thomas 👋
 
-<!--
-**ansathomas1/ansathomas1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## WordPress & WooCommerce Developer
+📍 Kannur, Kerala, India
+💼 5+ years of WordPress Development Experience
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **CMS:** WordPress, WooCommerce
+- **Languages:** PHP, JavaScript, jQuery
+- **Frontend:** HTML5, CSS3
+- **Database:** MySQL
+- **Tools:** Git, REST API, AJAX
+- **Payments:** Stripe, PayPal Integration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 What I Do
+- Custom WordPress Plugin Development
+- WooCommerce Customization
+- Payment Gateway Integration
+- Custom Theme Development
+- WordPress Performance Optimization
+
+## 📫 Contact Me
+- LinkedIn: https://www.linkedin.com/in/ansa-thomas-b00342a2/
+- Email: ansathomas2@gmail.com
+- Portfolio: https://ansathomas1.github.io/
